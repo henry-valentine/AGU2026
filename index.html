@@ -53,40 +53,96 @@
         .reference a {
             overflow-wrap: anywhere;
         }
+
+        .authors {
+            font-size: 1.05rem;
+            line-height: 1.6;
+            margin-top: 12px;
+            margin-bottom: 8px;
+        }
+
+        .affiliations {
+            font-size: 0.9rem;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .presenter {
+            font-size: 0.85rem;
+            font-style: italic;
+            color: #555;
+            margin-top: 8px;
+        }
+
+        .presenter a {
+            font-style: normal;
+            color: #245c99;
+            text-decoration: none;
+        }
+
+        .presenter a:hover {
+            text-decoration: underline;
+        }
+        sup {
+            font-size: 0.7em;
+        }
     </style>
 </head>
 <body>
 
 <header>
     <p>AGU Annual Meeting 2026</p>
-    <h1>Your Poster Title</h1>
-    <p>Author names and affiliations</p>
+
+    <h1>Assessment and Climatological Improvement of Metallic Ion Transport in SAMI3 for Sporadic E Simulation</h1>
+
+    <div class="authors">
+        <strong>Henry Valentine</strong><sup>1,*</sup>,
+        Meghan Burleigh<sup>2</sup>,
+        Katherine Zawdie<sup>2</sup>,
+        McArthur Jones<sup>2</sup>,
+        Andrew Pepper<sup>1</sup>,
+        Douglass Drob<sup>2</sup>
+    </div>
+
+    <div class="affiliations">
+        <sup>1</sup> NRC Postdoctoral Research Associate,
+        U.S. Naval Research Laboratory, Washington, D.C., USA
+        <br>
+        <sup>2</sup> Space Science Division,
+        U.S. Naval Research Laboratory, Washington, D.C., USA
+    </div>
+
+    <div class="presenter">
+        * Presenting author |
+        <a href="mailto:henry.c.valentine5.ctr@us.navy.mil">henry.c.valentine5.ctr@us.navy.mil</a>
+    </div>
+
     <p>Supplementary Materials</p>
 </header>
 
 <nav>
-    <a href="#animation1">Animation 1</a>
-    <a href="#animation2">Animation 2</a>
+    <a href="#animation1">Mg+ Global Morphology</a>
+    <a href="#animation2">SAMI3 VS Ionosonde fbEs Comparison</a>
     <a href="#references">References</a>
 </nav>
 
 <section id="animation1">
-    <h2>Animation 1</h2>
-    <p>Description of the first animation.</p>
+    <h2>Mg+ Global Morphology</h2>
+    <p>Animated plot of global SAMI3 Mg+ density for July 2020. Global density shown at an altitude of 104 km. The longitude slice is taken at -120°E, corresponding to the black dashed line in the global plot.</p>
 
     <video controls loop muted playsinline preload="none">
-        <source src="animation1.mp4" type="video/mp4">
+        <source src="global_morphology_animation.mp4" type="video/mp4">
     </video>
 
     <a href="global_morphology_animation.mp4" download>Download MP4</a>
 </section>
 
 <section id="animation2">
-    <h2>Animation 2</h2>
-    <p>Description of the second animation.</p>
+    <h2>SAMI3 VS Ionosonde fbEs Comparison</h2>
+    <p>Time-series animation of median fbEs for SAMI3 and ionosondes. Grey dots indicate no valid data present.</p>
 
     <video controls loop muted playsinline preload="none">
-        <source src="animation2.mp4" type="video/mp4">
+        <source src="sami_vs_ionosonde_median_fbEs_summer_2020.mp4" type="video/mp4">
     </video>
 
     <a href="sami_vs_ionosonde_median_fbEs_summer_2020.mp4" download>Download MP4</a>
