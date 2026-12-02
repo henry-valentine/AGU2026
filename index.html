@@ -6,22 +6,54 @@
     <title>AGU 2026 | Supplementary Materials</title>
 
     <style>
+        :root {
+            color-scheme: light dark;
+
+            /* Light theme */
+            --background: #ffffff;
+            --text: #222222;
+            --muted: #555555;
+            --heading: #24476b;
+            --link: #245c99;
+            --border: #dddddd;
+            --divider: #24476b;
+            --video-bg: #f5f5f5;
+            --button: #24476b;
+            --button-hover: #19334d;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --background: #111827;
+                --text: #e2e8f0;
+                --muted: #94a3b8;
+                --heading: #93c5fd;
+                --link: #93c5fd;
+                --border: #334155;
+                --divider: #334155;
+                --video-bg: #0b101b;
+                --button: #2563eb;
+                --button-hover: #1d4ed8;
+            }
+        }
+
         body {
             font-family: Arial, sans-serif;
             max-width: 1000px;
             margin: 40px auto;
             padding: 0 20px;
-            color: #222;
+            background-color: var(--background);
+            color: var(--text);
             line-height: 1.6;
         }
 
         header {
-            border-bottom: 2px solid #24476b;
+            border-bottom: 2px solid var(--divider);
             padding-bottom: 20px;
         }
 
         h1, h2 {
-            color: #24476b;
+            color: var(--heading);
         }
 
         section {
@@ -31,12 +63,12 @@
         video {
             width: 100%;
             max-height: 75vh;
-            background: #f5f5f5;
+            background: var(--video-bg);
             border-radius: 6px;
         }
 
         a {
-            color: #245c99;
+            color: var(--link);
         }
 
         nav a {
@@ -49,42 +81,71 @@
             margin-bottom: 1.2em;
             font-size: 0.95rem;
         }
-        
+
         .reference a {
             overflow-wrap: anywhere;
         }
 
         .authors {
             font-size: 1.05rem;
-            line-height: 1.6;
-            margin-top: 12px;
-            margin-bottom: 8px;
+            margin: 12px 0 8px;
         }
 
         .affiliations {
             font-size: 0.9rem;
-            color: #555;
+            color: var(--muted);
             line-height: 1.5;
         }
 
         .presenter {
             font-size: 0.85rem;
             font-style: italic;
-            color: #555;
+            color: var(--muted);
             margin-top: 8px;
         }
 
         .presenter a {
             font-style: normal;
-            color: #245c99;
             text-decoration: none;
         }
 
         .presenter a:hover {
             text-decoration: underline;
         }
+
         sup {
             font-size: 0.7em;
+        }
+
+        .pdf-button {
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 4px 8px 4px 0;
+            background-color: var(--button);
+            color: white;
+            border: 1px solid var(--button);
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 0.95rem;
+        }
+
+        .pdf-button.secondary {
+            background-color: transparent;
+            color: var(--link);
+        }
+
+        .pdf-button:hover {
+            background-color: var(--button-hover);
+            color: white;
+        }
+
+        .poster-preview {
+            display: block;
+            width: 100%;
+            height: auto;
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            margin-bottom: 16px;
         }
     </style>
 </head>
@@ -121,10 +182,31 @@
 </header>
 
 <nav>
+    <a href="#poster">Poster PDF</a>
     <a href="#animation1">Mg+ Global Morphology</a>
     <a href="#animation2">SAMI3 VS Ionosonde fbEs Comparison</a>
     <a href="#references">References</a>
 </nav>
+
+<section id="poster">
+    <h2>Conference Poster</h2>
+
+    <p>Presented at the AGU Annual Meeting 2026.</p>
+
+    <a href="poster.pdf" target="_blank" rel="noopener">
+        <img src="poster-preview.png"
+            alt="Preview of AGU 2026 conference poster"
+            class="poster-preview">
+    </a>
+
+    <a class="pdf-button" href="VALENTINE_AGU2026_SA11E-3292.pdf" target="_blank" rel="noopener">
+        View Poster (PDF)
+    </a>
+
+    <a class="pdf-button secondary" href="VALENTINE_AGU2026_SA11E-3292.pdf" download>
+        Download PDF
+    </a>
+</section>
 
 <section id="animation1">
     <h2>Mg+ Global Morphology</h2>
